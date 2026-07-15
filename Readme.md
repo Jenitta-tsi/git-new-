@@ -42,6 +42,15 @@ give the comments in the comments in the local project files
 git remote add orgin 'give the url in the github after create the repository'
 git push -u orgin main
 
+create branch from the main branch 
+git branch newbranch
+
+To check the new branch 
+git checkout newbranch 
+
+Single method is used to check that both the create new branch and checkout 
+git checkout -b feature
+
 
 
 
