@@ -52,6 +52,13 @@ Single method is used to check that both the create new branch and checkout
 git checkout -b feature
 
 
+To show the branches in github 
+git push -u orgin branchname
+
+After the push and pull request or merge changes does'nt show on the local if want to show we want to give the comment
+git pull 
+
+
 
 
 
